@@ -1,0 +1,5 @@
+tensorflow
+datasets
+nltk
+pillow
+opencv-python
